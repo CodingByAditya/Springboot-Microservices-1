@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.aditya","l":"CrudBoot20Application"},{"p":"com.aditya.entity","l":"Product"},{"p":"com.aditya.controller","l":"ProductController"},{"p":"com.aditya.repository","l":"ProductRepository"}];updateSearchResults();

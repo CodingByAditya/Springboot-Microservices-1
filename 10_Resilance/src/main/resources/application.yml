@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: 07_Resilance
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      getWeatherCircuitBreaker:
+        register-health-indicator: true
+        sliding-window-size: 5
+        failure-rate-threshold: 50
+        wait-duration-in-open-state: 10s
+        permitted-number-of-calls-in-half-open-state: 2
+        minimum-number-of-calls: 5
+        automatic-transition-from-open-to-half-open-enabled: true
+        slow-call-rate-threshold: 100
+        slow-call-duration-threshold: 2s

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Products</title></head>
+<body>
+<h2>Product Catalog</h2>
+<table border="1">
+<tr><th>Name</th><th>Price</th><th>Stock</th></tr>
+<tr th:each="p : ${products}">
+    <td th:text="${p.name}"></td>
+    <td th:text="${p.price}"></td>
+    <td th:text="${p.stock}"></td>
+</tr>
+</table>
+<a href="/logout">Logout</a>
+</body>
+</html>

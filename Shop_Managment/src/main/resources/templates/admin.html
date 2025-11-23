@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Admin Dashboard</title></head>
+<body>
+<h2>Admin - Manage Products</h2>
+<form th:action="@{/admin/add}" th:object="${product}" method="post">
+    <input type="text" th:field="*{name}" placeholder="Product Name"/>
+    <input type="number" th:field="*{price}" placeholder="Price"/>
+    <input type="number" th:field="*{stock}" placeholder="Stock"/>
+    <button type="submit">Add Product</button>
+</form>
+<hr/>
+<table border="1">
+<tr><th>Name</th><th>Price</th><th>Stock</th></tr>
+<tr th:each="p : ${products}">
+    <td th:text="${p.name}"></td>
+    <td th:text="${p.price}"></td>
+    <td th:text="${p.stock}"></td>
+</tr>
+</table>
+<a href="/logout">Logout</a>
+</body>
+</html>

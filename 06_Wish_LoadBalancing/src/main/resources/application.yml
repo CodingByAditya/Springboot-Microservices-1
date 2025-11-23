@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Wish_LoadBalancing
+
+  boot:
+    admin:
+      client:
+        url: http://localhost:2222/
+
+server:
+  port: 1000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'

@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: 08_Rate_Limiting
+
+resilience4j:
+  ratelimiter:
+    instances:
+      getWeatherRateLimitor:
+        limit-for-period: 2
+        limit-refresh-period: 10s
+        timeout-duration: 5s
